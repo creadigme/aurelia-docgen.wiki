@@ -1,3 +1,19 @@
+# Summary
+
+Copyright © 2022 [Creadigme](https://www.creadigme.net).
+
+**Disclaimer**
+
+This project has a dual license:
+- The **AGPLv3** License - see the [LICENSE file](LICENSE) for details.
+- A private license agreement for private or/and commercial use.
+
+See [the FAQ on licensing](#faq).
+
+Do not hesitate to [contact us](https://creadigme.net/contact/).
+
+# FAQ
+
 **Q:** Can I use this project with my **AGPLv3** project ?
 
 **A:** Yes
