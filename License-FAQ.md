@@ -1,5 +1,3 @@
-# License FAQ
-
 **Q:** Can I use this project with my **AGPLv3** project ?
 
 **A:** Yes
